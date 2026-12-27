@@ -33,7 +33,8 @@
     "게임 화면 선택",
     "본문으로 이동",
     "매일 10건",
-    "안드로이드용 1인칭 철거 액션 게임 BUILDINGFALL. 2,000개 현장에서 폭파 순서를 정하고 제한 시간 안에 탈출하세요."
+    "안드로이드용 1인칭 철거 액션 게임 BUILDINGFALL. 2,000개 현장에서 폭파 순서를 정하고 제한 시간 안에 탈출하세요.",
+    "서비스 이용약관"
   ],
   "en": [
     "Screenshots",
@@ -68,7 +69,8 @@
     "Choose a screenshot",
     "Skip to content",
     "10 a day",
-    "BUILDINGFALL is a first-person demolition game for Android. Plan your blasts across 2,000 job sites and get out before time runs out."
+    "BUILDINGFALL is a first-person demolition game for Android. Plan your blasts across 2,000 job sites and get out before time runs out.",
+    "Terms of Service"
   ],
   "ja": [
     "ゲーム画面",
@@ -103,7 +105,8 @@
     "ゲーム画面を選択",
     "本文へ移動",
     "毎日10件",
-    "Android向け一人称視点の解体アクション「BUILDINGFALL」。2,000の現場で爆破の順番を決め、時間内に脱出しよう。"
+    "Android向け一人称視点の解体アクション「BUILDINGFALL」。2,000の現場で爆破の順番を決め、時間内に脱出しよう。",
+    "利用規約"
   ],
   "zh-Hans": [
     "游戏画面",
@@ -138,7 +141,8 @@
     "选择游戏画面",
     "跳到正文",
     "每天 10 项",
-    "BUILDINGFALL 是一款 Android 第一人称爆破拆除游戏。在 2,000 个现场安排引爆顺序，限时撤离。"
+    "BUILDINGFALL 是一款 Android 第一人称爆破拆除游戏。在 2,000 个现场安排引爆顺序，限时撤离。",
+    "服务条款"
   ],
   "zh-Hant": [
     "遊戲畫面",
@@ -173,7 +177,8 @@
     "選擇遊戲畫面",
     "跳到正文",
     "每天 10 項",
-    "BUILDINGFALL 是一款 Android 第一人稱爆破拆除遊戲。在 2,000 個現場安排引爆順序，限時撤離。"
+    "BUILDINGFALL 是一款 Android 第一人稱爆破拆除遊戲。在 2,000 個現場安排引爆順序，限時撤離。",
+    "服務條款"
   ]
 }
   const one = s => document.querySelector(s)

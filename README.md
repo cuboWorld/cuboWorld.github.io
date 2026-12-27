@@ -35,6 +35,8 @@ The public game page lives in `buildingfall/` in this site repository. Keep the 
 
 The Android game privacy policy is at https://cuboworld.github.io/buildingfall/privacy/ and covers the five site languages. Maintain all five articles in buildingfall/privacy/index.html together. Keep /privacy/ working for Squish Invaders.
 
+Use https://cuboworld.github.io/buildingfall/terms/ for the Android game's Terms of Service. Keep the five articles and their effective dates in `buildingfall/terms/index.html` in sync. Both BUILDINGFALL policies use `buildingfall/assets/policy.css` and `policy.js`. The root `/terms/` link still belongs to Squish Invaders.
+
 ## Hosting and compatibility
 
 Buildless HTML, CSS and JavaScript. GitHub Pages publishes main from the repository

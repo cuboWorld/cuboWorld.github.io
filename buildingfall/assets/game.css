@@ -70,7 +70,8 @@ h2{letter-spacing:-.04em;line-height:1.28;font-size:clamp(1.8rem,3.4vw,3.15rem)}
 .email{white-space:nowrap;margin-left:auto;color:var(--gold);font-weight:650;text-decoration:underline}
 footer{padding-block:34px;color:var(--muted);font-size:.9rem}
 footer .mark{font-size:20px;color:#fff}
-footer a:last-child{margin-left:auto;text-decoration:underline}
+footer .legal{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px 24px}
+footer .legal a{text-decoration:underline;text-underline-offset:4px}
 dialog{background:#0e1b25;color:var(--light);border:1px solid #34424c;padding:0;width:min(95vw,1050px);max-height:95dvh}
 body:has(dialog[open]){overflow:hidden}
 dialog::backdrop{background:#02070bee}
@@ -109,6 +110,7 @@ dialog p{font-size:.86rem;padding:13px 18px;color:var(--muted)}
   .support{padding-block:32px 36px;gap:12px 15px}.support img{width:52px;align-self:start}
   .support p{font-size:.84rem}.email{font-size:.88rem}
   footer{flex-wrap:wrap;justify-content:space-between}
+  footer .legal{width:100%;margin-left:0}
   footer small{order:3;width:100%}
 }
 @media(max-width:880px){
