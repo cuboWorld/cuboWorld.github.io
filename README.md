@@ -22,9 +22,11 @@ Traditional Chinese (ko, en, ja, zh-Hans, zh-Hant). Use ?lang=ja to link to a sp
 language. The selected language is passed to game links. Edit index.html,
 assets/brand.css and assets/brand.js for the brand homepage.
 
-Squish Invaders’ introduction and five-language policies are maintained separately in
-cuboWorld/squish-invaders. Its routes are /squish-invaders/,
-/squish-invaders/terms/ and /squish-invaders/privacy/.
+## Squish Invaders
+
+Maintain the game page and its five-language policies in [squish-invaders/](squish-invaders/).
+Keep /squish-invaders/, /squish-invaders/terms/ and /squish-invaders/privacy/ stable.
+The original site was imported from cuboWorld/squish-invaders at commit 681fa59.
 Do not present the game's terms as brand-wide terms. The game operator remains cuboWorld.
 
 ## BUILDINGFALL
@@ -37,16 +39,18 @@ The Android game privacy policy is at https://cuboworld.github.io/buildingfall/p
 
 Buildless HTML, CSS and JavaScript. GitHub Pages publishes main from the repository
 root, with .nojekyll. No installation or build is needed. Run
-python -m http.server 4173 --bind 127.0.0.1 for a brand-only local preview.
-Mount the separate game checkout at /squish-invaders/ to preview both sites together.
+`python -m http.server 4173 --bind 127.0.0.1` from this directory to preview the catalog
+and both games together. Publish updates for all three through this repository.
 
 /privacy/ and /terms/ are legacy redirects to the game's new documents. They preserve
 query strings and fragments, including account deletion anchors. Keep these available
 for existing app and store links. JavaScript-disabled visitors can use the five-language
 links on each redirect page.
 
-Keep app-ads.txt at the hostname root even if the game's developer website URL contains
-/squish-invaders/. Keep root robots.txt and sitemaps aligned with the public routes.
+Squish Invaders and BUILDINGFALL share one AdMob publisher. Keep one copy of the
+publisher entry in [app-ads.txt](app-ads.txt) at the hostname root. Use each game's
+own page as its developer website on Google Play. Keep robots.txt and sitemaps
+aligned with the public routes.
 The website uses no third-party analytics or ad trackers.
 
 ## Previous site
