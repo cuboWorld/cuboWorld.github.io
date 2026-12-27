@@ -31,6 +31,8 @@ Do not present the game's terms as brand-wide terms. The game operator remains c
 
 The public game page lives in `buildingfall/` in this site repository. Keep the private Unity project separate. The static page uses artwork and captures from the game and loads the stadium video only on request. The language selector uses the same five codes as the catalog. Update the Korean HTML and the translations in `buildingfall/assets/game.js` together. Keep the Android status as coming soon until the store listing is available.
 
+The Android game privacy policy is at https://cuboworld.github.io/buildingfall/privacy/ and covers the five site languages. Maintain all five articles in buildingfall/privacy/index.html together. Keep /privacy/ working for Squish Invaders.
+
 ## Hosting and compatibility
 
 Buildless HTML, CSS and JavaScript. GitHub Pages publishes main from the repository

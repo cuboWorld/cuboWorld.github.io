@@ -33,8 +33,7 @@
     "게임 화면 선택",
     "본문으로 이동",
     "매일 10건",
-    "안드로이드용 1인칭 철거 퍼즐. 2,000개 현장에서 나만의 해법을 찾고 변화하는 도시를 만나세요.",
-    "웹사이트 개인정보 안내"
+    "안드로이드용 1인칭 철거 퍼즐. 2,000개 현장에서 나만의 해법을 찾고 변화하는 도시를 만나세요."
   ],
   "en": [
     "Screenshots",
@@ -69,8 +68,7 @@
     "Choose a screenshot",
     "Skip to content",
     "10 a day",
-    "A first-person demolition puzzle for Android. Find your own solutions at 2,000 sites and watch the city change.",
-    "Website privacy"
+    "A first-person demolition puzzle for Android. Find your own solutions at 2,000 sites and watch the city change."
   ],
   "ja": [
     "ゲーム画面",
@@ -105,8 +103,7 @@
     "ゲーム画面を選択",
     "本文へ移動",
     "毎日10件",
-    "Android向け一人称視点の解体パズル。2,000の現場で自分だけの解き方を見つけ、街の変化を楽しみましょう。",
-    "サイトのプライバシー"
+    "Android向け一人称視点の解体パズル。2,000の現場で自分だけの解き方を見つけ、街の変化を楽しみましょう。"
   ],
   "zh-Hans": [
     "游戏画面",
@@ -141,8 +138,7 @@
     "选择游戏画面",
     "跳到正文",
     "每天 10 项",
-    "Android 第一人称拆除解谜游戏。在 2,000 个现场找到自己的解法，见证城市的变化。",
-    "网站隐私"
+    "Android 第一人称拆除解谜游戏。在 2,000 个现场找到自己的解法，见证城市的变化。"
   ],
   "zh-Hant": [
     "遊戲畫面",
@@ -177,8 +173,7 @@
     "選擇遊戲畫面",
     "跳到正文",
     "每天 10 項",
-    "Android 第一人稱拆除解謎遊戲。在 2,000 個現場找到自己的解法，見證城市的變化。",
-    "網站隱私權"
+    "Android 第一人稱拆除解謎遊戲。在 2,000 個現場找到自己的解法，見證城市的變化。"
   ]
 }
   const one = s => document.querySelector(s)
