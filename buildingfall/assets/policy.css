@@ -25,3 +25,21 @@ h1 span{display:inline-block}
 .meta a{white-space:nowrap}
 address{margin-bottom:18px}
 @media(max-width:520px){.meta time{flex-basis:100%}.meta{gap:8px 16px}}
+.data-removal{margin:36px 0;padding-block:20px 6px;border-block:1px solid #d6dbda}
+.data-removal h2{margin:0 0 4px;font-size:clamp(1.25rem,3vw,1.6rem);text-wrap:balance}
+.delete-languages,.request-contact{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px}
+.delete-languages{font-size:.88rem;margin:0 0 16px}
+.delete-languages a{padding:4px 0}
+.request{background:#f6eed8;border-left:4px solid #efb431;padding:clamp(14px,3vw,24px);line-height:1.65}
+.request+p{margin-top:12px}
+.request ol{margin:8px 0;padding-left:1.35rem}
+.request li::marker{font-weight:750}
+.request p{margin:0}
+.request-contact{margin-top:16px;font-size:.94rem}
+.request-contact a{background:#142a39;color:#fff;padding:10px 16px;font-weight:700;text-decoration:none;border-radius:4px}
+.request-contact a:hover{text-decoration:underline}
+.request-contact span{user-select:all}
+.data-removal h3{font-size:1.1rem;margin:24px 0 5px;scroll-margin-top:22px}
+.data-removal dl{margin:0}
+.data-removal dt{font-weight:650;color:#435867}
+.data-removal dd{margin:0 0 14px}
