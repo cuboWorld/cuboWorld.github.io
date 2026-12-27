@@ -15,6 +15,19 @@
 .game-list .game-cover{aspect-ratio:16/9;min-height:0;height:auto;width:100%}
 .game-list .game-cover img{transform:none;object-position:center;transform-origin:center}
 .game-list .game-cover:hover img:first-child{transform:scale(1.035)}
+/* The translated link already names the game. Keep the artwork's title in
+   the open left half, allowing for different margins in each official logo. */
+#game .game-cover::after{
+  content:"";position:absolute;pointer-events:none;
+  left:23.3%;top:48%;width:50%;aspect-ratio:2;
+  transform:translate(-50%,-50%) rotate(-4deg);
+  background:url("/squish-invaders/assets/game-logo-ko.png") center/contain no-repeat;
+  filter:drop-shadow(0 3px 3px #a55c231c);
+}
+#game .game-cover:lang(en)::after{width:38.5%;background-image:url("/squish-invaders/assets/game-logo.png")}
+#game .game-cover:lang(ja)::after{width:39%;background-image:url("/squish-invaders/assets/game-logo-ja.png")}
+#game .game-cover:lang(zh-Hans)::after{width:54%;background-image:url("/squish-invaders/assets/game-logo-zh-Hans.png")}
+#game .game-cover:lang(zh-Hant)::after{width:53%;background-image:url("/squish-invaders/assets/game-logo-zh-Hant.png")}
 #buildingfall .game-cover{background:#17212a}
 #buildingfall .fall-logo{position:absolute;left:4%;top:8%;width:49%;height:auto;filter:drop-shadow(0 3px 7px #08111780)}
 .game-list .game-info{padding:clamp(25px,3vw,42px);flex:1}
