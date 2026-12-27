@@ -19,7 +19,7 @@ header .wrap{height:78px}
 .mark span{font-weight:800}.mark b{color:var(--gold)}
 .mark:before{content:"";width:14px;height:18px;border-radius:5px 7px 4px 5px;transform:rotate(-12deg);background:var(--gold);margin-right:11px}
 nav{margin-left:auto;font-weight:620;font-size:15px}
-header nav a{display:inline-flex;align-items:center;min-height:44px}
+header nav a{display:inline-flex;align-items:center;min-height:44px;line-height:1.4}
 .policy-link{color:var(--gold);gap:7px}
 .policy-link:hover,.policy-link:focus-visible{text-decoration:underline}
 select{padding:7px 9px;font-size:14px;border:1px solid #465764;border-radius:5px;background:var(--ink)}
@@ -113,17 +113,23 @@ dialog p{font-size:.86rem;padding:13px 18px;color:var(--muted)}
   footer .legal{width:100%;margin-left:0}
   footer small{order:3;width:100%}
 }
-@media(max-width:880px){
+@media(max-width:1000px){
   header .wrap,header nav{gap:16px}
 }
-@media(max-width:780px){
+@media(max-width:900px){
   header .wrap{height:auto;min-height:0;flex-wrap:wrap;gap:0 10px;padding-top:10px}
   header select{margin-left:auto}
   header nav{order:1;width:100%;margin-top:10px;justify-content:space-between;border-top:1px solid var(--rule);font-size:14px;gap:8px}
 }
-@media(max-width:410px){
+@media(max-width:515px){
   .policy-link svg{display:none}
-  html:lang(ja) header nav{font-size:clamp(12px,3.6vw,14px)}
+  header nav{font-size:clamp(13px,3.5vw,14px)}
+}
+@media(max-width:440px){
+  header nav:is(:lang(en),:lang(ja)){display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:0 8px}
+}
+@media(max-width:365px){
+  header nav{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:0 8px}
 }
 @media(max-width:515px){
   .genre{font-size:1.3rem}.pitch{font-size:.94rem}
