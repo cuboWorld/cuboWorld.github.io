@@ -48,6 +48,7 @@
       footerTagline: "Small worlds. Playful ideas.",
       privacyFooter: "Privacy policy",
       termsFooter: "Terms of Service",
+      deletionFooter: "Request data deletion",
       tapLabel: "TAP",
       growLabel: "GROW",
       challengeLabel: "CHALLENGE",
@@ -101,6 +102,7 @@
       footerTagline: "小さな世界に、遊び心を。",
       privacyFooter: "プライバシーポリシー",
       termsFooter: "利用規約",
+      deletionFooter: "データ削除の依頼",
       tapLabel: "タップ",
       growLabel: "育成",
       challengeLabel: "挑戦",
@@ -154,6 +156,7 @@
       footerTagline: "小小世界，有趣想象。",
       privacyFooter: "隐私政策",
       termsFooter: "服务条款",
+      deletionFooter: "申请删除数据",
       tapLabel: "点击",
       growLabel: "成长",
       challengeLabel: "挑战",
@@ -207,6 +210,7 @@
       footerTagline: "小小世界，有趣想像。",
       privacyFooter: "隱私權政策",
       termsFooter: "服務條款",
+      deletionFooter: "申請刪除資料",
       tapLabel: "點擊",
       growLabel: "成長",
       challengeLabel: "挑戰",
@@ -243,6 +247,7 @@
     for (const link of document.querySelectorAll('[data-privacy-link], [data-terms-link]')) {
       link.hash = language;
     }
+    document.querySelector('[data-deletion-link]').hash = language === 'ko' ? 'delete-data' : `delete-data-${language}`;
     for (const link of document.querySelectorAll('[data-home-link], [data-brand-link]')) {
       link.search = language === 'ko' ? '' : `?lang=${language}`;
     }

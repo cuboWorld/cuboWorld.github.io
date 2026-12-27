@@ -34,7 +34,8 @@
     "본문으로 이동",
     "매일 10건",
     "안드로이드용 1인칭 철거 액션 게임 BUILDINGFALL. 2,000개 현장에서 폭파 순서를 정하고 제한 시간 안에 탈출하세요.",
-    "서비스 이용약관"
+    "서비스 이용약관",
+    "데이터 삭제 요청"
   ],
   "en": [
     "Screenshots",
@@ -70,7 +71,8 @@
     "Skip to content",
     "10 a day",
     "BUILDINGFALL is a first-person demolition game for Android. Plan your blasts across 2,000 job sites and get out before time runs out.",
-    "Terms of Service"
+    "Terms of Service",
+    "Request data deletion"
   ],
   "ja": [
     "ゲーム画面",
@@ -106,7 +108,8 @@
     "本文へ移動",
     "毎日10件",
     "Android向け一人称視点の解体アクション「BUILDINGFALL」。2,000の現場で爆破の順番を決め、時間内に脱出しよう。",
-    "利用規約"
+    "利用規約",
+    "データ削除の依頼"
   ],
   "zh-Hans": [
     "游戏画面",
@@ -142,7 +145,8 @@
     "跳到正文",
     "每天 10 项",
     "BUILDINGFALL 是一款 Android 第一人称爆破拆除游戏。在 2,000 个现场安排引爆顺序，限时撤离。",
-    "服务条款"
+    "服务条款",
+    "申请删除数据"
   ],
   "zh-Hant": [
     "遊戲畫面",
@@ -178,7 +182,8 @@
     "跳到正文",
     "每天 10 項",
     "BUILDINGFALL 是一款 Android 第一人稱爆破拆除遊戲。在 2,000 個現場安排引爆順序，限時撤離。",
-    "服務條款"
+    "服務條款",
+    "申請刪除資料"
   ]
 }
   const one = s => document.querySelector(s)
@@ -212,6 +217,7 @@
       const url = new URL(el.href)
       if (lang === 'ko') url.searchParams.delete('lang')
       else url.searchParams.set('lang', lang)
+      if (el.classList.contains('deletion')) url.hash = lang === 'ko' ? 'delete-data' : 'delete-data-' + lang
       el.href = url.href
     })
     show(active)
