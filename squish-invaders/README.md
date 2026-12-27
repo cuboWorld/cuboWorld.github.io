@@ -29,7 +29,8 @@ open /squish-invaders/ on the local server.
 - The five official, unmodified Google Play badges are served locally. See the
   [Google Play badge resources](https://play.google.com/intl/en_us/badges/).
 - Keep policies aligned with actual shipped functionality. The current game is free,
-  uses optional rewarded ads, and supports optional Google linking and Firebase saves.
+  uses optional rewarded ads, and offers optional Google Play Games cloud saves on Android
+  from version 0.1.20 (22). Keep the deletion path for older versions available.
   Do not publish internal-test roadmaps or unverified recovery promises as user terms.
 - The catalog and legacy /privacy/ and /terms/ redirects live one directory up.
   Keep redirects and deletion anchors working.
