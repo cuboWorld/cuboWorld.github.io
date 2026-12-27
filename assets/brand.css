@@ -8,3 +8,20 @@
 @media(max-width:900px){.site-header{gap:25px}.brand-intro{grid-template-columns:1.25fr 1fr;gap:7%;padding-block:65px}.brand-intro h1{font-size:3rem}.intro-note p{font-size:1rem}.game-info{padding:35px 8%}.game-cover{min-height:420px}.game-info h3{font-size:1.85rem}.site-footer{flex-wrap:wrap;gap:20px}.site-footer>p{width:100%}.contact-layout{gap:7%}.game-page-note{max-width:260px}}
 @media(max-width:650px){.shell{width:88%}.site-header{gap:18px;min-height:88px;flex-wrap:wrap;padding-block:20px 16px}.wordmark{font-size:1.5rem}.site-header nav{order:3;flex-basis:100%;margin:0;gap:25px;font-size:.875rem}.language-select{margin-left:auto}.brand-intro{grid-template-columns:1fr;gap:28px;padding-block:46px 45px}.brand-intro h1{font-size:clamp(2.5rem,10vw,3.7rem);margin-top:19px}.intro-note{max-width:100%;justify-self:start;padding:0}.intro-note p{font-size:1rem;max-width:430px}.text-link{margin-top:17px}.eyebrow{font-size:.875rem;letter-spacing:1px}.section-heading{display:block;padding-top:25px;margin-bottom:22px}.section-heading h2{font-size:1.45rem}.section-heading p{margin-top:8px;font-size:.875rem}.game-card{grid-template-columns:1fr;border-radius:12px}.game-cover{height:300px;min-height:0}.game-cover img{transform:scale(1.12);transform-origin:right center}.game-cover:hover img{transform:scale(1.15)}.game-info{padding:29px 8% 32px}.game-info h3{font-size:1.9rem;margin-top:16px}.game-description{margin-top:18px}.game-page-note{max-width:100%;font-size:.875rem}.games-section{padding-bottom:48px}.button{margin-top:24px}.contact-layout{grid-template-columns:1fr;padding-block:39px 43px;gap:25px}.contact-section h2{margin-top:12px}.email-link{font-size:1.0625rem;overflow-wrap:anywhere}.site-privacy{padding-block:26px}.site-footer{padding-block:26px 30px;gap:21px}.site-footer nav{width:100%;margin-left:0;gap:15px 24px}.site-footer>p{font-size:.875rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game-cover img,.button{transition:none}}
+
+/* Two games share the same full-width artwork ratio and action baseline. */
+.game-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.5vw,34px)}
+.game-list .game-card{display:flex;flex-direction:column;min-width:0}
+.game-list .game-cover{aspect-ratio:16/9;min-height:0;height:auto;width:100%}
+.game-list .game-cover img{transform:none;object-position:center;transform-origin:center}
+.game-list .game-cover:hover img:first-child{transform:scale(1.035)}
+#buildingfall .game-cover{background:#17212a}
+#buildingfall .fall-logo{position:absolute;left:4%;top:8%;width:49%;height:auto;filter:drop-shadow(0 3px 7px #08111780)}
+.game-list .game-info{padding:clamp(25px,3vw,42px);flex:1}
+.game-list .game-info h3{margin-top:15px}
+.game-list .game-original-name{margin-top:3px}
+.game-list .game-description{max-width:none;margin:18px 0 26px}
+.game-list .button{margin-top:auto}
+@media(min-width:801px){.brand-intro{padding-block:clamp(54px,5.1vw,80px)}}
+@media(max-width:760px){.game-list{grid-template-columns:1fr}.game-list .game-info{padding:26px 7% 30px}.game-list .game-description{margin:14px 0 22px}}
+@media(prefers-reduced-motion:reduce){.game-list .game-cover:hover img:first-child{transform:none}}

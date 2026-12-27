@@ -2,13 +2,14 @@
 
 The cuboWorld personal brand website and games catalog. The homepage introduces
 the brand and links to each game's own website; it is not a single game's homepage.
-Only the existing game is listed. Add future games when real information is available.
+The catalog lists Squish Invaders and BUILDINGFALL.
 
 Visitor-facing copy should introduce the games naturally. "Brand" and "personal
 brand" describe the internal site direction, not public identity labels; do not
 display those labels or their translations in page copy, metadata or link labels.
 
 - Brand: https://cuboworld.github.io/
+- BUILDINGFALL: https://cuboworld.github.io/buildingfall/
 - Squish Invaders: https://cuboworld.github.io/squish-invaders/
 - Website privacy: https://cuboworld.github.io/#site-privacy
 - Authorized ad sellers: https://cuboworld.github.io/app-ads.txt
@@ -21,10 +22,14 @@ Traditional Chinese (ko, en, ja, zh-Hans, zh-Hant). Use ?lang=ja to link to a sp
 language. The selected language is passed to game links. Edit index.html,
 assets/brand.css and assets/brand.js for the brand homepage.
 
-The game's introduction and five-language policies are maintained separately in
+Squish Invaders’ introduction and five-language policies are maintained separately in
 cuboWorld/squish-invaders. Its routes are /squish-invaders/,
 /squish-invaders/terms/ and /squish-invaders/privacy/.
 Do not present the game's terms as brand-wide terms. The game operator remains cuboWorld.
+
+## BUILDINGFALL
+
+The public game page lives in `buildingfall/` in this site repository. Keep the private Unity project separate. The static page uses artwork and captures from the game and loads the stadium video only on request. The language selector uses the same five codes as the catalog. Update the Korean HTML and the translations in `buildingfall/assets/game.js` together. Keep the Android status as coming soon until the store listing is available.
 
 ## Hosting and compatibility
 
